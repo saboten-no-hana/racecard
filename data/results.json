@@ -1,6 +1,6 @@
 {
  "source": "JRAホームページ レース結果",
- "updated": "2026-11-29T14:43+09:00",
+ "updated": "2026-11-29T14:46+09:00",
  "days": [
   {
    "date": "2026-11-28",
@@ -2738,8 +2738,8 @@
    "jockey": "C.ルメール",
    "rtime": "1:28.6",
    "margin": "１０",
-   "corner": "",
-   "last3f": "",
+   "corner": "5-6",
+   "last3f": "40.5",
    "hweight": "470(+8)",
    "pop": "10",
    "runners": 16
@@ -2767,8 +2767,8 @@
    "jockey": "C.デムーロ",
    "rtime": "1:24.7",
    "margin": "１／２",
-   "corner": "",
-   "last3f": "",
+   "corner": "1-1",
+   "last3f": "37.1",
    "hweight": "516(-4)",
    "pop": "2",
    "runners": 16
