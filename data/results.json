@@ -1,6 +1,6 @@
 {
  "source": "JRAホームページ レース結果",
- "updated": "2026-11-29T14:11+09:00",
+ "updated": "2026-11-29T14:17+09:00",
  "days": [
   {
    "date": "2026-11-28",
@@ -2680,8 +2680,8 @@
    "jockey": "横山 和生",
    "rtime": "1:37.5",
    "margin": "２ 1/2",
-   "corner": "",
-   "last3f": "",
+   "corner": "14-13",
+   "last3f": "36.0",
    "hweight": "490(+4)",
    "pop": "5",
    "runners": 16
@@ -2709,8 +2709,8 @@
    "jockey": "T.マーカンド",
    "rtime": "1:38.2",
    "margin": "２ 1/2",
-   "corner": "",
-   "last3f": "",
+   "corner": "7-8",
+   "last3f": "37.0",
    "hweight": "454(+2)",
    "pop": "12",
    "runners": 16
