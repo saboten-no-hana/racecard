@@ -1,6 +1,6 @@
 {
  "source": "JRAホームページ レース結果",
- "updated": "2026-11-29T10:13+09:00",
+ "updated": "2026-11-29T10:28+09:00",
  "days": [
   {
    "date": "2026-11-28",
@@ -2250,6 +2250,35 @@
    "hweight": "500(-4)",
    "pop": "10",
    "runners": 12
+  },
+  {
+   "key": "2026-11-29|京都|2|2024106238",
+   "horseId": "2024106238",
+   "name": "ガランテリア",
+   "clubId": "carrot",
+   "date": "2026-11-29",
+   "venue": "京都",
+   "r": 2,
+   "time": "10:10",
+   "raceName": "2歳未勝利",
+   "grade": "",
+   "cls": "未勝利",
+   "surface": "芝",
+   "dist": 1800,
+   "status": "",
+   "finish": "1",
+   "waku": "8",
+   "umaban": "9",
+   "sexAge": "牡2",
+   "weight": "56.0",
+   "jockey": "西村 淳也",
+   "rtime": "1:47.6",
+   "margin": "",
+   "corner": "1-1",
+   "last3f": "34.8",
+   "hweight": "460(+10)",
+   "pop": "4",
+   "runners": 10
   }
  ]
 }
