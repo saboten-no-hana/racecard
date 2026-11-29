@@ -1,9 +1,16 @@
 {
  "source": "JRAホームページ レース結果",
- "updated": "2026-11-28T16:33+09:00",
+ "updated": "2026-11-29T09:48+09:00",
  "days": [
   {
    "date": "2026-11-28",
+   "venues": [
+    "東京",
+    "京都"
+   ]
+  },
+  {
+   "date": "2026-11-29",
    "venues": [
     "東京",
     "京都"
@@ -2040,6 +2047,64 @@
    "hweight": "416(+2)",
    "pop": "18",
    "runners": 18
+  },
+  {
+   "key": "2026-11-29|東京|1|2024104142",
+   "horseId": "2024104142",
+   "name": "デスタンドレ",
+   "clubId": "normandy",
+   "date": "2026-11-29",
+   "venue": "東京",
+   "r": 1,
+   "time": "09:30",
+   "raceName": "2歳未勝利",
+   "grade": "",
+   "cls": "未勝利",
+   "surface": "ダ",
+   "dist": 1600,
+   "status": "",
+   "finish": "14",
+   "waku": "7",
+   "umaban": "14",
+   "sexAge": "牡2",
+   "weight": "55.0",
+   "jockey": "☆ 長浜 鴻緒",
+   "rtime": "1:41.0",
+   "margin": "アタマ",
+   "corner": "13-14",
+   "last3f": "38.5",
+   "hweight": "434(+2)",
+   "pop": "13",
+   "runners": 16
+  },
+  {
+   "key": "2026-11-29|東京|1|2024107076",
+   "horseId": "2024107076",
+   "name": "シュートザワークス",
+   "clubId": "g1",
+   "date": "2026-11-29",
+   "venue": "東京",
+   "r": 1,
+   "time": "09:30",
+   "raceName": "2歳未勝利",
+   "grade": "",
+   "cls": "未勝利",
+   "surface": "ダ",
+   "dist": 1600,
+   "status": "",
+   "finish": "2",
+   "waku": "3",
+   "umaban": "5",
+   "sexAge": "牡2",
+   "weight": "56.0",
+   "jockey": "横山 武史",
+   "rtime": "1:38.6",
+   "margin": "３ 1/2",
+   "corner": "6-6",
+   "last3f": "36.9",
+   "hweight": "494(+2)",
+   "pop": "2",
+   "runners": 16
   }
  ]
 }
