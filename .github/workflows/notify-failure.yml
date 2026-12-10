@@ -1,0 +1,46 @@
+name: 失敗の通知（Discord）
+# 出馬表・結果・登録抹消の取得と、テストが main で失敗した時に、Discord のチャンネルへ知らせる（12/10〜、tools/notify_discord.py）。
+#   GitHub からのメール（saboten.github@gmail.com 宛て）はこれまで通り届く。これはスマホで気づきやすくするための追加の通知。
+#   送り先は Discord の Webhook の URL。Settings → Secrets and variables → Actions の DISCORD_WEBHOOK_URL に置く（コードには書かない）。
+#   登録していなければ何もせず正常終了する。JRA にはアクセスしない（GitHub の API で失敗の中身を読み、Discord に1通送るだけ）。
+#   順番待ちのまま置き換えられた実行（土日の結果の取得で毎回ある）と、手動で取り消した実行は知らせない。
+#   ジョブの上限時間で打ち切られた実行（「cancelled」と表示される）は知らせる。
+# 手動実行で「テスト送信」ができる: run_id が空なら確認の文を、実行の番号（Actions の実行のページの URL の数字）を入れると
+#   その実行を【テスト】として送る（成功した実行でも送る）。
+# workflow_run は main にあるこのファイルでしか動かない（作業ブランチのテストの失敗は知らせない）。
+on:
+  workflow_run:
+    workflows: [出馬表の取得, 結果の取得, 登録抹消・競走馬登録の取得, テスト]
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      run_id:
+        description: 'テスト送信: 空なら確認の文を送る。実行の番号を入れると、その実行の通知を【テスト】として送る'
+        required: false
+        default: ''
+permissions:
+  actions: read   # 実行・ジョブの情報
+  checks: read    # ジョブの注記（エラーの中身）
+concurrency:
+  group: notify-failure-${{ github.event.workflow_run.id || github.run_id }}
+jobs:
+  notify:
+    # 成功・スキップは起動しない（Actions の一覧に余計な実行を増やさない）。cancelled は中で見分ける
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      contains(fromJSON('["failure","timed_out","startup_failure","cancelled"]'), github.event.workflow_run.conclusion)
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          sparse-checkout: tools/notify_discord.py
+          sparse-checkout-cone-mode: false
+      - name: Discord に知らせる
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          RUN_ID: ${{ github.event.workflow_run.id || inputs.run_id }}
+          TEST: ${{ github.event_name == 'workflow_dispatch' && '1' || '' }}
+        run: python3 tools/notify_discord.py
