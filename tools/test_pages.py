@@ -95,7 +95,7 @@ class TestPages(unittest.TestCase):
         cls.pw.stop()
         cls.tearDownServer()
 
-    def open(self, path, storage, width=1280, mobile=False):
+    def open(self, path, storage, width=1280, mobile=False, now=NOW, races=RACES, status=None):
         ctx = self.browser.new_context(viewport={'width': width, 'height': 900}, has_touch=mobile, is_mobile=mobile,
                                        timezone_id='Asia/Tokyo', locale='ja-JP')
         self.addCleanup(ctx.close)
@@ -107,19 +107,25 @@ class TestPages(unittest.TestCase):
         def fulfill(body):   # 引数が2つの関数は Playwright が (route, request) で呼ぶので、1つにする
             text = json.dumps(body, ensure_ascii=False)
             return lambda r: r.fulfill(status=200, content_type='application/json', body=text)
-        for name, body in (('races', RACES), ('results', RESULTS), ('retired', RETIRED)):
+        for name, body in (('races', races), ('results', RESULTS), ('retired', RETIRED)):
             page.route(f'**/data/{name}.json', fulfill(body))
-        page.route('**/data/status.json', lambda r: r.fulfill(status=404, body=''))
-        page.clock.install(time=NOW)
+        if status:
+            page.route('**/data/status.json', fulfill(status))
+        else:
+            page.route('**/data/status.json', lambda r: r.fulfill(status=404, body=''))
+        page.clock.install(time=now)
         init = ''.join(f'localStorage.setItem({json.dumps(k)}, {json.dumps(json.dumps(v, ensure_ascii=False))});' for k, v in storage.items())
         page.add_init_script("if(!sessionStorage.getItem('_init')){sessionStorage.setItem('_init','1');" + init + '}')
         page.goto(self.base + path)
         page.wait_for_selector('#p-list .prow', timeout=20000)
         return page, errors
 
-    def image(self, page):
-        """#out に描かれた PNG（新しく描き直されたもの）の (幅, 高さ)"""
-        page.wait_for_function("document.querySelector('#out').src.startsWith('blob:')", timeout=20000)
+    def image(self, page, before=None):
+        """#out に描かれた PNG（新しく描き直されたもの）の (幅, 高さ)。
+        before: 設定を変える前の #out の src。描き直しで src が変わるまで待つ（12/11〜。以前は 600ms 待つだけで、
+        手元で1回、横長に切り替えたあとに描き直し前の縦長の画像を読んで失敗した）"""
+        page.wait_for_function("b => document.querySelector('#out').src.startsWith('blob:') && document.querySelector('#out').src !== b",
+                               arg=before, timeout=20000)
         page.wait_for_timeout(600)   # 描き直しの待ち（schedule は 140ms 後）
         b64 = page.evaluate("""async () => { const b = await (await fetch(document.querySelector('#out').src)).blob();
           return await new Promise(r => { const f = new FileReader(); f.onload = () => r(f.result.split(',')[1]); f.readAsDataURL(b); }); }""")
@@ -141,8 +147,9 @@ class TestPages(unittest.TestCase):
         self.assertEqual(saved['settings']['handle'], '', '以前の既定値 @your_account が空になっていない')
         self.assertNotIn('_anyUma', saved['settings'], '描画用の値が保存データに入っている')
         self.assertEqual(page.input_value('#s-handle'), '')
+        before = page.evaluate("document.querySelector('#out').src")
         page.check('input[name=size][value="16:9"]', force=True)
-        w, h = self.image(page)
+        w, h = self.image(page, before)
         self.assertGreater(w, h)                           # 横長
         page.locator('#p-list button.add:not([disabled])').first.click()
         self.assertEqual(page.inner_text('#count'), '7')   # 一覧から追加できる
@@ -192,6 +199,27 @@ class TestPages(unittest.TestCase):
             with self.subTest(handle=handle):
                 page, errors = self.open('result/', {'racecard.v2': card_state(2, '4:5', handle)})
                 self.assertEqual(page.input_value('#s-handle'), want)
+                self.assertEqual(errors, [])
+
+    def test_umaban_getting(self):
+        """金曜の馬番の取得中（status.json の kind umaban）は「馬番が発表されました。…取得中」を出し、自動の読み直しのボタンも出す（12/11〜）。
+        取得中でなければ「馬番の発表待ち」、木曜の「集計中」（kind なし）は馬番の日には出さない"""
+        races = {**RACES, 'horses': [{**h, 'waku': '', 'umaban': ''} for h in RACES['horses']]}
+        now = '2026-11-13T10:08:00+09:00'
+        st = {'state': 'collecting', 'kind': 'umaban', 'dates': ['2026-11-14'], 'since': '2026-11-13T10:07:30+09:00',
+              'eta': '2026-11-13T10:12:00+09:00', 'pages': 50}
+        for status, want, ng in ((st, '11/14(土) の馬番が発表されました。', '発表待ち'),
+                                 (None, '11/14(土) の馬番の発表待ち', '取得中'),
+                                 ({**st, 'kind': None}, '11/14(土) の馬番の発表待ち', '取得中'),
+                                 ({**st, 'dates': ['2026-11-15']}, '11/14(土) の馬番の発表待ち', '取得中')):
+            with self.subTest(status=status and status.get('kind'), dates=status and status['dates']):
+                page, errors = self.open('', {}, now=now, races=races, status=status)
+                text = page.inner_text('#p-state')
+                self.assertIn(want, text)
+                self.assertNotIn(ng, text)
+                self.assertEqual(page.locator('#p-reload').count(), 1)
+                if status is st:
+                    self.assertIn('10:12ごろ', text)
                 self.assertEqual(errors, [])
 
     def test_phone_width(self):
