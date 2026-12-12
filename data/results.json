@@ -1,6 +1,6 @@
 {
  "source": "JRAホームページ レース結果",
- "updated": "2026-12-12T10:33+09:00",
+ "updated": "2026-12-12T10:36+09:00",
  "days": [
   {
    "date": "2026-12-12",
@@ -265,13 +265,42 @@
    "sexAge": "牝2",
    "weight": "55.0",
    "jockey": "川田 将雅",
-   "rtime": "",
+   "rtime": "1:22.2",
    "margin": "１ 1/4",
    "corner": "9-8",
-   "last3f": "",
+   "last3f": "35.0",
    "hweight": "426(0)",
    "pop": "1",
-   "runners": 5
+   "runners": 18
+  },
+  {
+   "key": "2026-12-12|阪神|2|2024106897",
+   "horseId": "2024106897",
+   "name": "ルミナスジェム",
+   "clubId": "g1",
+   "date": "2026-12-12",
+   "venue": "阪神",
+   "r": 2,
+   "time": "10:15",
+   "raceName": "2歳未勝利",
+   "grade": "",
+   "cls": "未勝利",
+   "surface": "芝",
+   "dist": 1400,
+   "status": "",
+   "finish": "9",
+   "waku": "8",
+   "umaban": "17",
+   "sexAge": "牝2",
+   "weight": "55.0",
+   "jockey": "小崎 綾也",
+   "rtime": "1:22.6",
+   "margin": "ハナ",
+   "corner": "16-16",
+   "last3f": "34.7",
+   "hweight": "418(0)",
+   "pop": "11",
+   "runners": 18
   },
   {
    "key": "2026-12-12|阪神|2|2024107011",
@@ -294,13 +323,13 @@
    "sexAge": "牡2",
    "weight": "56.0",
    "jockey": "松若 風馬",
-   "rtime": "",
+   "rtime": "1:22.4",
    "margin": "３／４",
    "corner": "9-9",
-   "last3f": "",
+   "last3f": "35.1",
    "hweight": "470(-12)",
    "pop": "5",
-   "runners": 5
+   "runners": 18
   }
  ]
 }
