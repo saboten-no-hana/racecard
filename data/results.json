@@ -1,6 +1,6 @@
 {
  "source": "JRAホームページ レース結果",
- "updated": "2026-12-12T08:46+09:00",
+ "updated": "2026-12-12T10:03+09:00",
  "days": [
   {
    "date": "2026-12-12",
@@ -11,5 +11,35 @@
    ]
   }
  ],
- "horses": []
+ "horses": [
+  {
+   "key": "2026-12-12|阪神|1|2024100023",
+   "horseId": "2024100023",
+   "name": "グランエール",
+   "clubId": "insel",
+   "date": "2026-12-12",
+   "venue": "阪神",
+   "r": 1,
+   "time": "09:45",
+   "raceName": "2歳未勝利",
+   "grade": "",
+   "cls": "未勝利",
+   "surface": "芝",
+   "dist": 1800,
+   "status": "",
+   "finish": "6",
+   "waku": "5",
+   "umaban": "8",
+   "sexAge": "牝2",
+   "weight": "55.0",
+   "jockey": "武 豊",
+   "rtime": "1:47.8",
+   "margin": "アタマ",
+   "corner": "3-3",
+   "last3f": "35.4",
+   "hweight": "448(-4)",
+   "pop": "3",
+   "runners": 14
+  }
+ ]
 }
