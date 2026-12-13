@@ -1,6 +1,6 @@
 {
  "source": "JRAホームページ レース結果",
- "updated": "2026-12-13T13:38+09:00",
+ "updated": "2026-12-13T13:41+09:00",
  "days": [
   {
    "date": "2026-12-12",
@@ -3550,13 +3550,13 @@
    "sexAge": "せん5",
    "weight": "58.0",
    "jockey": "国分 恭介",
-   "rtime": "",
+   "rtime": "1:33.5",
    "margin": "１ 1/4",
-   "corner": "",
-   "last3f": "",
+   "corner": "5-4",
+   "last3f": "34.9",
    "hweight": "440(0)",
    "pop": "10",
-   "runners": 5
+   "runners": 17
   },
   {
    "key": "2026-12-13|阪神|7|2022101263",
@@ -3581,11 +3581,11 @@
    "jockey": "松若 風馬",
    "rtime": "1:33.2",
    "margin": "",
-   "corner": "",
-   "last3f": "",
+   "corner": "7-7",
+   "last3f": "34.3",
    "hweight": "480(-2)",
    "pop": "2",
-   "runners": 5
+   "runners": 17
   },
   {
    "key": "2026-12-13|阪神|7|2023106392",
@@ -3608,13 +3608,13 @@
    "sexAge": "牡3",
    "weight": "57.0",
    "jockey": "田口 貫太",
-   "rtime": "",
+   "rtime": "1:33.2",
    "margin": "アタマ",
-   "corner": "",
-   "last3f": "",
+   "corner": "15-13",
+   "last3f": "33.7",
    "hweight": "452(+2)",
    "pop": "8",
-   "runners": 5
+   "runners": 17
   }
  ]
 }
