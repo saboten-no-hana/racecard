@@ -1,9 +1,17 @@
 {
  "source": "JRAホームページ レース結果",
- "updated": "2026-12-12T16:33+09:00",
+ "updated": "2026-12-13T09:58+09:00",
  "days": [
   {
    "date": "2026-12-12",
+   "venues": [
+    "中山",
+    "阪神",
+    "中京"
+   ]
+  },
+  {
+   "date": "2026-12-13",
    "venues": [
     "中山",
     "阪神",
@@ -2505,6 +2513,64 @@
    "hweight": "482(-2)",
    "pop": "2",
    "runners": 9
+  },
+  {
+   "key": "2026-12-13|中京|1|2024106249",
+   "horseId": "2024106249",
+   "name": "ヴェールダムール",
+   "clubId": "lion",
+   "date": "2026-12-13",
+   "venue": "中京",
+   "r": 1,
+   "time": "09:40",
+   "raceName": "2歳未勝利",
+   "grade": "",
+   "cls": "未勝利",
+   "surface": "ダ",
+   "dist": 1800,
+   "status": "",
+   "finish": "7",
+   "waku": "4",
+   "umaban": "5",
+   "sexAge": "牝2",
+   "weight": "55.0",
+   "jockey": "富田 暁",
+   "rtime": "1:58.4",
+   "margin": "１／２",
+   "corner": "6-6-6-7",
+   "last3f": "40.6",
+   "hweight": "502(0)",
+   "pop": "2",
+   "runners": 13
+  },
+  {
+   "key": "2026-12-13|中京|1|2024107015",
+   "horseId": "2024107015",
+   "name": "パクスフェリーチェ",
+   "clubId": "shadai",
+   "date": "2026-12-13",
+   "venue": "中京",
+   "r": 1,
+   "time": "09:40",
+   "raceName": "2歳未勝利",
+   "grade": "",
+   "cls": "未勝利",
+   "surface": "ダ",
+   "dist": 1800,
+   "status": "",
+   "finish": "1",
+   "waku": "5",
+   "umaban": "7",
+   "sexAge": "牝2",
+   "weight": "55.0",
+   "jockey": "西塚 洸二",
+   "rtime": "1:57.5",
+   "margin": "",
+   "corner": "11-10-6-5",
+   "last3f": "39.6",
+   "hweight": "446(+8)",
+   "pop": "1",
+   "runners": 13
   }
  ]
 }
