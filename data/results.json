@@ -1,6 +1,6 @@
 {
  "source": "JRAホームページ レース結果",
- "updated": "2026-12-13T15:28+09:00",
+ "updated": "2026-12-13T15:38+09:00",
  "days": [
   {
    "date": "2026-12-12",
@@ -3207,6 +3207,35 @@
    "corner": "16-16-8-11",
    "last3f": "39.4",
    "hweight": "506(0)",
+   "pop": "13",
+   "runners": 16
+  },
+  {
+   "key": "2026-12-13|中山|11|2021100114",
+   "horseId": "2021100114",
+   "name": "ブレーザー",
+   "clubId": "normandy",
+   "date": "2026-12-13",
+   "venue": "中山",
+   "r": 11,
+   "time": "15:20",
+   "raceName": "カペラステークス",
+   "grade": "GIII",
+   "cls": "オープン",
+   "surface": "ダ",
+   "dist": 1200,
+   "status": "",
+   "finish": "中止",
+   "waku": "4",
+   "umaban": "7",
+   "sexAge": "牡5",
+   "weight": "57.0",
+   "jockey": "田辺 裕信",
+   "rtime": "",
+   "margin": "",
+   "corner": "-",
+   "last3f": "",
+   "hweight": "528(0)",
    "pop": "13",
    "runners": 16
   },
