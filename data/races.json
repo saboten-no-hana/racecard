@@ -1,6 +1,6 @@
 {
  "source": "JRAホームページ 出馬表",
- "updated": "2026-12-19T10:12+09:00",
+ "updated": "2026-12-20T10:05+09:00",
  "days": [
   {
    "date": "2026-12-19",
@@ -3625,7 +3625,7 @@
    "cls": "未勝利",
    "surface": "芝",
    "dist": 1400,
-   "jockey": "荻野 琢真",
+   "jockey": "菱田 裕二",
    "waku": "6",
    "umaban": "12",
    "sexAge": "牝2",
@@ -4402,7 +4402,7 @@
    "cls": "新馬",
    "surface": "芝",
    "dist": 1800,
-   "jockey": "斎藤 新",
+   "jockey": "幸 英明",
    "waku": "5",
    "umaban": "7",
    "sexAge": "牝2",
@@ -4738,7 +4738,7 @@
    "cls": "オープン",
    "surface": "ダ",
    "dist": 1800,
-   "jockey": "斎藤 新",
+   "jockey": "幸 英明",
    "waku": "4",
    "umaban": "7",
    "sexAge": "牡5",
