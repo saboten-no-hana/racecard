@@ -1,6 +1,6 @@
 {
  "source": "JRAホームページ レース結果",
- "updated": "2026-12-20T15:58+09:00",
+ "updated": "2026-12-20T16:01+09:00",
  "days": [
   {
    "date": "2026-12-19",
@@ -6395,7 +6395,7 @@
    "rtime": "1:35.9",
    "margin": "３",
    "corner": "13-13",
-   "last3f": "",
+   "last3f": "36.9",
    "hweight": "456(+2)",
    "pop": "18",
    "runners": 18
@@ -6424,7 +6424,7 @@
    "rtime": "1:37.5",
    "margin": "６",
    "corner": "4-6",
-   "last3f": "",
+   "last3f": "38.9",
    "hweight": "458(+6)",
    "pop": "16",
    "runners": 18
@@ -6453,7 +6453,7 @@
    "rtime": "1:36.4",
    "margin": "アタマ",
    "corner": "1-1",
-   "last3f": "",
+   "last3f": "38.3",
    "hweight": "460(0)",
    "pop": "4",
    "runners": 18
@@ -6482,7 +6482,7 @@
    "rtime": "1:35.1",
    "margin": "３",
    "corner": "4-4",
-   "last3f": "",
+   "last3f": "36.7",
    "hweight": "454(-10)",
    "pop": "8",
    "runners": 18
