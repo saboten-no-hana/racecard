@@ -1,6 +1,6 @@
 {
  "source": "JRAホームページ レース結果",
- "updated": "2026-12-20T14:28+09:00",
+ "updated": "2026-12-20T14:31+09:00",
  "days": [
   {
    "date": "2026-12-19",
@@ -4075,7 +4075,7 @@
    "rtime": "2:06.4",
    "margin": "１／２",
    "corner": "18-18-13-4",
-   "last3f": "",
+   "last3f": "38.9",
    "hweight": "460(+2)",
    "pop": "4",
    "runners": 18
@@ -4104,7 +4104,7 @@
    "rtime": "2:06.1",
    "margin": "ハナ",
    "corner": "14-14-15-8",
-   "last3f": "",
+   "last3f": "38.3",
    "hweight": "482(-6)",
    "pop": "8",
    "runners": 18
@@ -4133,7 +4133,7 @@
    "rtime": "2:10.3",
    "margin": "２",
    "corner": "3-3-3-7",
-   "last3f": "",
+   "last3f": "43.7",
    "hweight": "468(-4)",
    "pop": "5",
    "runners": 18
@@ -4162,7 +4162,7 @@
    "rtime": "2:06.7",
    "margin": "２",
    "corner": "1-1-1-1",
-   "last3f": "",
+   "last3f": "40.4",
    "hweight": "522(0)",
    "pop": "11",
    "runners": 18
@@ -4191,7 +4191,7 @@
    "rtime": "2:11.1",
    "margin": "５",
    "corner": "3-3-6-15",
-   "last3f": "",
+   "last3f": "44.2",
    "hweight": "502(0)",
    "pop": "18",
    "runners": 18
@@ -4220,7 +4220,7 @@
    "rtime": "2:09.1",
    "margin": "２ 1/2",
    "corner": "8-9-7-13",
-   "last3f": "",
+   "last3f": "41.9",
    "hweight": "472(+2)",
    "pop": "9",
    "runners": 18
@@ -4249,7 +4249,7 @@
    "rtime": "2:05.7",
    "margin": "１ 3/4",
    "corner": "11-11-10-8",
-   "last3f": "",
+   "last3f": "38.4",
    "hweight": "456(+6)",
    "pop": "6",
    "runners": 18
@@ -4278,7 +4278,7 @@
    "rtime": "2:10.0",
    "margin": "クビ",
    "corner": "8-8-7-10",
-   "last3f": "",
+   "last3f": "42.9",
    "hweight": "478(+16)",
    "pop": "3",
    "runners": 18
@@ -4307,7 +4307,7 @@
    "rtime": "2:06.8",
    "margin": "クビ",
    "corner": "6-6-4-2",
-   "last3f": "",
+   "last3f": "40.1",
    "hweight": "440(+2)",
    "pop": "12",
    "runners": 18
@@ -4336,7 +4336,7 @@
    "rtime": "2:05.4",
    "margin": "",
    "corner": "11-12-10-5",
-   "last3f": "",
+   "last3f": "38.0",
    "hweight": "478(+8)",
    "pop": "1",
    "runners": 18
