@@ -1,6 +1,6 @@
 {
  "source": "JRAホームページ レース結果",
- "updated": "2026-12-26T12:56+09:00",
+ "updated": "2026-12-26T13:23+09:00",
  "days": [
   {
    "date": "2026-12-26",
@@ -677,6 +677,35 @@
    "hweight": "530(初出走)",
    "pop": "11",
    "runners": 15
+  },
+  {
+   "key": "2026-12-26|阪神|7|2023107295",
+   "horseId": "2023107295",
+   "name": "リヒトミューレ",
+   "clubId": "sunday",
+   "date": "2026-12-26",
+   "venue": "阪神",
+   "r": 7,
+   "time": "13:05",
+   "raceName": "3歳以上2勝クラス",
+   "grade": "",
+   "cls": "2勝クラス",
+   "surface": "ダ",
+   "dist": 1800,
+   "status": "",
+   "finish": "6",
+   "waku": "7",
+   "umaban": "12",
+   "sexAge": "牡3",
+   "weight": "57.0",
+   "jockey": "T.マーカンド",
+   "rtime": "1:52.6",
+   "margin": "１／２",
+   "corner": "",
+   "last3f": "",
+   "hweight": "522(+4)",
+   "pop": "7",
+   "runners": 14
   }
  ]
 }
