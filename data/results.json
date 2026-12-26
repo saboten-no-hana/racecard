@@ -1,6 +1,6 @@
 {
  "source": "JRAホームページ レース結果",
- "updated": "2026-12-26T15:19+09:00",
+ "updated": "2026-12-26T15:28+09:00",
  "days": [
   {
    "date": "2026-12-26",
@@ -904,8 +904,8 @@
    "jockey": "坂口 智康",
    "rtime": "5:02.9",
    "margin": "大差",
-   "corner": "",
-   "last3f": "",
+   "corner": "8-8-7-7",
+   "last3f": "14.8",
    "hweight": "478(-2)",
    "pop": "8",
    "runners": 10
@@ -933,8 +933,8 @@
    "jockey": "高田 潤",
    "rtime": "4:56.5",
    "margin": "１／２",
-   "corner": "",
-   "last3f": "",
+   "corner": "5-5-4-4",
+   "last3f": "14.5",
    "hweight": "486(+2)",
    "pop": "2",
    "runners": 10
@@ -962,8 +962,8 @@
    "jockey": "上野 翔",
    "rtime": "4:56.4",
    "margin": "３ 1/2",
-   "corner": "",
-   "last3f": "",
+   "corner": "2-2-2-2",
+   "last3f": "14.5",
    "hweight": "476(+2)",
    "pop": "4",
    "runners": 10
