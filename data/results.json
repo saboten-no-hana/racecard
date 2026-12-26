@@ -1,6 +1,6 @@
 {
  "source": "JRAホームページ レース結果",
- "updated": "2026-12-26T13:41+09:00",
+ "updated": "2026-12-26T13:44+09:00",
  "days": [
   {
    "date": "2026-12-26",
@@ -938,6 +938,35 @@
    "hweight": "522(+4)",
    "pop": "7",
    "runners": 14
+  },
+  {
+   "key": "2026-12-26|阪神|8|2024106654",
+   "horseId": "2024106654",
+   "name": "サンタンジェロ",
+   "clubId": "sunday",
+   "date": "2026-12-26",
+   "venue": "阪神",
+   "r": 8,
+   "time": "13:35",
+   "raceName": "万両賞",
+   "grade": "",
+   "cls": "1勝クラス",
+   "surface": "芝",
+   "dist": 1400,
+   "status": "",
+   "finish": "5",
+   "waku": "3",
+   "umaban": "3",
+   "sexAge": "牝2",
+   "weight": "55.0",
+   "jockey": "三浦 皇成",
+   "rtime": "1:23.3",
+   "margin": "１",
+   "corner": "",
+   "last3f": "",
+   "hweight": "460(0)",
+   "pop": "6",
+   "runners": 7
   }
  ]
 }
