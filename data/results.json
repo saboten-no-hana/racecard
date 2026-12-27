@@ -1,6 +1,6 @@
 {
  "source": "JRAホームページ レース結果",
- "updated": "2026-12-27T16:03+09:00",
+ "updated": "2026-12-27T16:06+09:00",
  "days": [
   {
    "date": "2026-12-26",
@@ -2506,8 +2506,8 @@
    "jockey": "A.プーシャン",
    "rtime": "2:34.3",
    "margin": "１",
-   "corner": "",
-   "last3f": "",
+   "corner": "14-13-7-10",
+   "last3f": "37.7",
    "hweight": "486(0)",
    "pop": "14",
    "runners": 16
@@ -2535,8 +2535,8 @@
    "jockey": "岩田 望来",
    "rtime": "2:34.9",
    "margin": "２ 1/2",
-   "corner": "",
-   "last3f": "",
+   "corner": "12-13-7-12",
+   "last3f": "38.3",
    "hweight": "490(-4)",
    "pop": "3",
    "runners": 16
@@ -2564,8 +2564,8 @@
    "jockey": "C.デムーロ",
    "rtime": "2:33.0",
    "margin": "",
-   "corner": "",
-   "last3f": "",
+   "corner": "4-4-5-5",
+   "last3f": "36.7",
    "hweight": "516(+6)",
    "pop": "1",
    "runners": 16
@@ -2593,8 +2593,8 @@
    "jockey": "C.ルメール",
    "rtime": "2:34.5",
    "margin": "１／２",
-   "corner": "",
-   "last3f": "",
+   "corner": "7-9-7-12",
+   "last3f": "37.9",
    "hweight": "476(-2)",
    "pop": "4",
    "runners": 16
@@ -2622,8 +2622,8 @@
    "jockey": "川田 将雅",
    "rtime": "2:33.0",
    "margin": "クビ",
-   "corner": "",
-   "last3f": "",
+   "corner": "16-16-13-10",
+   "last3f": "36.2",
    "hweight": "460(-4)",
    "pop": "8",
    "runners": 16
