@@ -1,6 +1,6 @@
 {
  "source": "JRAホームページ レース結果",
- "updated": "2026-12-27T16:43+09:00",
+ "updated": "2026-12-27T16:46+09:00",
  "days": [
   {
    "date": "2026-12-26",
@@ -2651,8 +2651,8 @@
    "jockey": "C.デムーロ",
    "rtime": "1:36.6",
    "margin": "クビ",
-   "corner": "",
-   "last3f": "",
+   "corner": "13-14-10",
+   "last3f": "34.8",
    "hweight": "468(-4)",
    "pop": "8",
    "runners": 16
@@ -2680,8 +2680,8 @@
    "jockey": "武 豊",
    "rtime": "1:36.7",
    "margin": "１／２",
-   "corner": "",
-   "last3f": "",
+   "corner": "6-8-10",
+   "last3f": "35.3",
    "hweight": "482(+2)",
    "pop": "3",
    "runners": 16
@@ -2709,8 +2709,8 @@
    "jockey": "T.マーカンド",
    "rtime": "1:37.1",
    "margin": "１／２",
-   "corner": "",
-   "last3f": "",
+   "corner": "6-10-10",
+   "last3f": "35.6",
    "hweight": "470(+2)",
    "pop": "4",
    "runners": 16
@@ -2738,8 +2738,8 @@
    "jockey": "C.ルメール",
    "rtime": "1:36.5",
    "margin": "クビ",
-   "corner": "",
-   "last3f": "",
+   "corner": "13-1-2",
+   "last3f": "35.6",
    "hweight": "500(+4)",
    "pop": "2",
    "runners": 16
